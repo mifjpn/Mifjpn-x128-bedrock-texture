@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn x128 FastLeaves (PBR)",
+    "description": "128x128 Zero-Overdraw Opaque PBR Leaf Overlay for Mifjpn x128 Texture (Bedrock 26.0+)",
+    "uuid": "ce1dda31-56fc-52b6-84c6-0c6b615d9649",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "117fe079-cb61-573b-8be7-f27eeb8f477c",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

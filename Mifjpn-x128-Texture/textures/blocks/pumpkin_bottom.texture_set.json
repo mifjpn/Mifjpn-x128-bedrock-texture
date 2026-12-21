@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "pumpkin_bottom",
+    "metalness_emissive_roughness": "pumpkin_bottom_mer",
+    "normal": "pumpkin_bottom_normal"
+  }
+}

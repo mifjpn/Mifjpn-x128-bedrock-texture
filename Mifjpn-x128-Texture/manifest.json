@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn x128 PBR Texture",
+    "description": "128x128 Deferred/Vibrant Visuals PBR Resource Pack (_mer + _normal) for Bedrock 26.0+",
+    "uuid": "25d78476-c175-5f31-beab-92a58de16260",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "d85bd205-a46d-5501-aff1-ba07153408d0",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

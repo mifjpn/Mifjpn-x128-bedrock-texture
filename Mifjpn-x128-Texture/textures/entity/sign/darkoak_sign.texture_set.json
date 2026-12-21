@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "darkoak_sign",
+    "metalness_emissive_roughness": "darkoak_sign_mer",
+    "normal": "darkoak_sign_normal"
+  }
+}
